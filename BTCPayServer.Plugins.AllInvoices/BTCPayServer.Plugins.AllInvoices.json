@@ -1,0 +1,17 @@
+{
+  "Identifier": "BTCPayServer.Plugins.AllInvoices",
+  "Name": "All Invoices",
+  "Version": "1.0.0.0",
+  "Description": "API endpoint to list all invoices across all stores on the server",
+  "SystemPlugin": false,
+  "Dependencies": [
+    {
+      "Identifier": "BTCPayServer",
+      "Condition": ">=1.12.0"
+    }
+  ],
+  "Documentation": null,
+  "Source": null,
+  "Author": null,
+  "AuthorLink": null
+}

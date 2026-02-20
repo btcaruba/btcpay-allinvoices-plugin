@@ -1,0 +1,49 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>BTCPayServer.Plugins.AllInvoices</AssemblyName>
+    <RootNamespace>BTCPayServer.Plugins.AllInvoices</RootNamespace>
+    <Product>All Invoices</Product>
+    <Description>API endpoint to list all invoices across all stores on the server</Description>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="BTCPayServer">
+      <HintPath>../btcpay-refs/BTCPayServer.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="BTCPayServer.Abstractions">
+      <HintPath>../btcpay-refs/BTCPayServer.Abstractions.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="BTCPayServer.Client">
+      <HintPath>../btcpay-refs/BTCPayServer.Client.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="BTCPayServer.Data">
+      <HintPath>../btcpay-refs/BTCPayServer.Data.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="BTCPayServer.Common">
+      <HintPath>../btcpay-refs/BTCPayServer.Common.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>../btcpay-refs/Newtonsoft.Json.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="NBitcoin">
+      <HintPath>../btcpay-refs/NBitcoin.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>
